@@ -443,6 +443,7 @@ if page == "Introduction 👩‍💼":
 
 
 
+'''
 # Display the selected page content based on the user's choice":
 elif page == "Visualization 📊":
     # Loading Animation
@@ -500,12 +501,12 @@ elif page == "Visualization 📊":
             <a href="{looker_studio_url}" target="_blank" class="rainbow-button">
                 <b><span style="color: #fff;">👉🏻 Go To Looker Studio 🌈</span></b>
             </a>
-            ''',
-            unsafe_allow_html=True
-            )
-        with column3:
-            st.write("")
-
+            '''#,
+           # unsafe_allow_html=True
+            #)
+        #with column3:
+            #st.write("")
+            
 
 
 elif page == "Prediction 📣":
