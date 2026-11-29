@@ -443,69 +443,68 @@ if page == "Introduction 👩‍💼":
 
 
 
-'''
-# Display the selected page content based on the user's choice":
-elif page == "Visualization 📊":
-    # Loading Animation
-    with st.spinner('Loading page...'):
-        st.balloons()
-        st.markdown(
-            """
-            <h1 style='text-align: center; font-size: 3.0em; font-weight: bold'>Data Visualization</h1>
-            <div style='height: 4px; 
-                        margin: 0 auto 20px auto; 
-                        width: 60%%; 
-                        background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet); 
-                        border-radius: 2px;'>
-            </div>
-            """,
-            unsafe_allow_html=True
-        )
-        # Embed Looker Studio report using iframe
-        looker_studio_url = "https://lookerstudio.google.com/embed/reporting/5fb89108-a8b4-4b27-b0ea-ebaba3091216/page/KQuNF"
-        components.iframe(looker_studio_url, height=600, width=1000)
+# # Display the selected page content based on the user's choice":
+# elif page == "Visualization 📊":
+#     # Loading Animation
+#     with st.spinner('Loading page...'):
+#         st.balloons()
+#         st.markdown(
+#             """
+#             <h1 style='text-align: center; font-size: 3.0em; font-weight: bold'>Data Visualization</h1>
+#             <div style='height: 4px; 
+#                         margin: 0 auto 20px auto; 
+#                         width: 60%%; 
+#                         background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet); 
+#                         border-radius: 2px;'>
+#             </div>
+#             """,
+#             unsafe_allow_html=True
+#         )
+#         # Embed Looker Studio report using iframe
+#         looker_studio_url = "https://lookerstudio.google.com/embed/reporting/5fb89108-a8b4-4b27-b0ea-ebaba3091216/page/KQuNF"
+#         components.iframe(looker_studio_url, height=600, width=1000)
 
-        # Custom CSS for the rainbow button
-        st.markdown(
-            """
-            <style>
-            .rainbow-button {
-                background: linear-gradient(90deg, red, orange, violet, indigo, yellow);
-                color: white !important;
-                padding: 10px 20px;
-                text-align: center;
-                text-decoration: none;
-                display: inline-block;
-                font-size: 16px;
-                margin: 4px 2px;
-                cursor: pointer;
-                border-radius: 8px;
-                border: none;
-            }
-            .rainbow-button:hover {
-                opacity: 0.8;
-            }
-            </style>
-            """,
-            unsafe_allow_html=True
-        )
-        # Layout with columns
-        column1, column2, column3 = st.columns([1, 1, 1])
-        with column1:
-            st.write("")
-        with column2:
-            # Custom rainbow button using HTML
-            looker_studio_url = "https://lookerstudio.google.com/embed/reporting/5fb89108-a8b4-4b27-b0ea-ebaba3091216/page/KQuNF"
-            st.markdown(
-            f'''
-            <a href="{looker_studio_url}" target="_blank" class="rainbow-button">
-                <b><span style="color: #fff;">👉🏻 Go To Looker Studio 🌈</span></b>
-            </a>
-            '''#,
-           # unsafe_allow_html=True
-            #)
-        #with column3:
-            #st.write("")
+#         # Custom CSS for the rainbow button
+#         st.markdown(
+#             """
+#             <style>
+#             .rainbow-button {
+#                 background: linear-gradient(90deg, red, orange, violet, indigo, yellow);
+#                 color: white !important;
+#                 padding: 10px 20px;
+#                 text-align: center;
+#                 text-decoration: none;
+#                 display: inline-block;
+#                 font-size: 16px;
+#                 margin: 4px 2px;
+#                 cursor: pointer;
+#                 border-radius: 8px;
+#                 border: none;
+#             }
+#             .rainbow-button:hover {
+#                 opacity: 0.8;
+#             }
+#             </style>
+#             """,
+#             unsafe_allow_html=True
+#         )
+#         # Layout with columns
+#         column1, column2, column3 = st.columns([1, 1, 1])
+#         with column1:
+#             st.write("")
+#         with column2:
+#             # Custom rainbow button using HTML
+#             looker_studio_url = "https://lookerstudio.google.com/embed/reporting/5fb89108-a8b4-4b27-b0ea-ebaba3091216/page/KQuNF"
+#             st.markdown(
+#             f'''
+#             <a href="{looker_studio_url}" target="_blank" class="rainbow-button">
+#                 <b><span style="color: #fff;">👉🏻 Go To Looker Studio 🌈</span></b>
+#             </a>
+#             ''',
+#             unsafe_allow_html=True
+#             )
+#         with column3:
+#             st.write("")
             
 
 
