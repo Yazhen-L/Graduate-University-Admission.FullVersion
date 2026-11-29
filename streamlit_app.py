@@ -69,7 +69,7 @@ st.set_page_config(
 st.sidebar.title("GradAdmissions 🎓")
 page = st.sidebar.radio(
     "Select Page",
-    ("Introduction 👩‍💼", "Visualization 📊", "Prediction 📣", "Explainability 📝", "MLFlow I Tracker 🚀", "MLflow II Runs 📈")
+    ("Introduction 👩‍💼", "Prediction 📣", "Explainability 📝", "MLFlow I Tracker 🚀", "MLflow II Runs 📈") # commented "Visualization 📊",
 )
 
 # Display the selected page content based on the user's choice
